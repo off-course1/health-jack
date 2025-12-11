@@ -1,0 +1,11 @@
+export const ERROR = 'error';
+export const VOTE = 'vote';
+export const VOTED = 'voted';
+export const JOIN = 'join';
+export const CHANGEVOTINGSTATUS = 'change_voting_status';
+export const STATUSCHANGED = 'status_changed';
+export const FINISHSESSION = 'finish_session';
+export const SESSIONFINISHED = 'session_finished';
+export const UPDATE_ROOM = 'update_room';
+export const NEW_VOTING = 'new_voting';
+export const NEW_VOTING_CREATED = 'new_voting_created';

@@ -1,0 +1,8 @@
+{
+  "packages/**/*.{ts,tsx,js,jsx}": [
+    "prettier --write"
+  ],
+  "packages/**/*.{css,json}": [
+    "prettier --write"
+  ]
+}

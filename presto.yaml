@@ -1,0 +1,7 @@
+app:
+  name: "health-jack"
+  description: "health-jack"
+  maintainer: "off-course1"
+  url: "https://github.com/off-course1/health-jack"
+  vendor: "off-course1"
+  ghe_repo: "health-jack"
